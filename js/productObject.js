@@ -1,4 +1,4 @@
-// оновлено 03.12.26: 10:18:45.  Категория цены: Самовивіз //
+// оновлено 03.12.26: 11:58:22.  Категория цены: Самовивіз //
 export const products = {
 	"Olija" : {
         "1" :  { 
@@ -3157,7 +3157,7 @@ export const products = {
             "promotion" : "1",
             "new-label" : "1",
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/sushka-ljubitel'skaja-van.jpg",
-            "inStock" : "1",
+            "inStock" : "0",
             },
         "198" :  { 
             "category" : "Печиво, пряники",
@@ -4201,7 +4201,7 @@ export const products = {
             "promotion" : "1",
             "new-label" : "1",
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/petrovs'ka-sloboda\\kava-petrovs'ka-sloboda-3-v1-micnij.jpg",
-            "inStock" : "1",
+            "inStock" : "0",
             },
         "263" :  { 
             "category" : "Кава",
@@ -6609,7 +6609,7 @@ export const products = {
             "promotion" : "1",
             "new-label" : "1",
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/kmf-jaroslav\\makaronni-virobi-jaroslav-miks-1-kg.jpg",
-            "inStock" : "0",
+            "inStock" : "1",
             },
         "413" :  { 
             "category" : "Макаронні вироби",
@@ -7241,22 +7241,6 @@ export const products = {
             },
         "452" :  { 
             "category" : "Крупи",
-            "productCode" : "2493",
-            "productFullName" : "Крупа кутя",
-            "productName" : "Крупа кутя",
-            "unit" : "кг.",
-            "baseUnit" : "кг.",
-            "coefficient" : "1",
-            "previousPrice" : "9.09",
-            "price" : "9.09",
-            "minCountUnit" : "25",
-            "promotion" : "1",
-            "new-label" : "1",
-            "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/photo-is-missing.jpg",
-            "inStock" : "1",
-            },
-        "453" :  { 
-            "category" : "Крупи",
             "productCode" : "516",
             "productFullName" : "Крупа перлова",
             "productName" : "Крупа перлова",
@@ -7271,7 +7255,7 @@ export const products = {
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/krupa-perlova.jpg",
             "inStock" : "1",
             },
-        "454" :  { 
+        "453" :  { 
             "category" : "Крупи",
             "productCode" : "518",
             "productFullName" : "Крупа перлова 0,9кг. фасована",
@@ -7287,7 +7271,7 @@ export const products = {
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/krupa-perlovaja-fas-09-kg.jpg",
             "inStock" : "1",
             },
-        "455" :  { 
+        "454" :  { 
             "category" : "Крупи",
             "productCode" : "520",
             "productFullName" : "Крупа пшенична 25 кг",
@@ -7303,7 +7287,7 @@ export const products = {
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/krupa-pshenichna-25-kg.jpg",
             "inStock" : "1",
             },
-        "456" :  { 
+        "455" :  { 
             "category" : "Крупи",
             "productCode" : "521",
             "productFullName" : "Крупа пшенична фас. 0,7 кг.",
@@ -7319,7 +7303,7 @@ export const products = {
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/krupa-pshenichna-fas-07-kg.jpg",
             "inStock" : "1",
             },
-        "457" :  { 
+        "456" :  { 
             "category" : "Крупи",
             "productCode" : "528",
             "productFullName" : "Крупа ячна",
@@ -7335,7 +7319,7 @@ export const products = {
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/krupa-jachna-25kg.jpg",
             "inStock" : "1",
             },
-        "458" :  { 
+        "457" :  { 
             "category" : "Крупи",
             "productCode" : "529",
             "productFullName" : "Крупа ячна фас. 0,7 кг.",
@@ -7351,7 +7335,7 @@ export const products = {
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/krupa-jachna-fas-07-kg.jpg",
             "inStock" : "1",
             },
-        "459" :  { 
+        "458" :  { 
             "category" : "Крупи",
             "productCode" : "4500",
             "productFullName" : "Кутя \"Різдвяна\" 800г.",
@@ -7365,6 +7349,22 @@ export const products = {
             "promotion" : "1",
             "new-label" : "1",
             "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/4500-kutja-rizdvjana-800g.jpg",
+            "inStock" : "1",
+            },
+        "459" :  { 
+            "category" : "Крупи",
+            "productCode" : "2512",
+            "productFullName" : "Кутя \"Різдвяна\" пшенична 600гр.",
+            "productName" : "Кутя фас. 600гр.",
+            "unit" : "шт.",
+            "baseUnit" : "шт.",
+            "coefficient" : "1",
+            "previousPrice" : "8.5",
+            "price" : "10.7",
+            "minCountUnit" : "25",
+            "promotion" : "1",
+            "new-label" : "1",
+            "imgSrc" : "https:\/\/olegeduc.github.io\/food-trade\/image\/2512-kutja-rizdvjana-600gr.jpg",
             "inStock" : "1",
             },
         "460" :  { 
