@@ -8,9 +8,15 @@
     <link rel="canonical" href="https://food-trade.com.ua/">
     <!-- Мгновенный HTML-редирект -->
     <meta http-equiv="refresh" content="0; url=https://food-trade.com.ua/">
-    <!-- Редирект через JavaScript (работает быстрее и не засоряет историю браузера) -->
+    <!-- Редирект через JavaScript (работает быстрее и не засоряет историю браузера) 
     <script>
         window.location.replace("https://food-trade.com.ua/");
+    </script> -->
+
+    <script>
+        if (confirm("Наш сайт переехал на новый адрес. Перейти на food-trade.com.ua?")) {
+            window.location.replace("https://food-trade.com.ua/");
+        }
     </script>
 </head>
 
