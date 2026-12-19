@@ -3,36 +3,21 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Перенаправление...</title>
-    <!-- Указывает поисковикам основной (канонический) адрес -->
-    <link rel="canonical" href="https://food-trade.com.ua/">
-    <!-- Мгновенный HTML-редирект -->
-    <meta http-equiv="refresh" content="0; url=https://food-trade.com.ua/">
-    <!-- Редирект через JavaScript (работает быстрее и не засоряет историю браузера) 
-    <script>
-        window.location.replace("https://food-trade.com.ua/");
-    </script> -->
-
-    <script>
-        const targetUrl = "https://food-trade.com.ua/";
-
-        if (confirm("Наш сайт змінив адресу. Перейти на food-trade.com.ua?")) {
-            window.location.replace(targetUrl);
-        } else {
-            document.title = "404 Not Found";
-            document.getElementById("app").innerHTML = `
-        <h1>404 Not Found</h1>
-        <p>Ця сторінка недоступна.</p>
-        <p><a href="${targetUrl}">Перейти за новою адресою</a></p>
-      `;
-        }
-    </script>
+    <title>Переезд сайта</title>
 </head>
 
 <body>
-    <p>Если перенаправление не произошло автоматически, перейдите по ссылке:
-        <a href="https://food-trade.com.ua/">food-trade.com.ua</a>.
-    </p>
+    <div id="app"></div>
+    <script>
+        const targetUrl = "https://food-trade.com.ua/";
+        const ok = window.confirm("Сайт переехал на " + targetUrl + ". Перейти?");
+        if (ok) {
+            window.location.replace(targetUrl);
+        } else {
+            document.title = "404 Not Found";
+            document.getElementById("app").innerHTML = "<h1>404 Not Found</h1><p>Переход отменён.</p>";
+        }
+    </script>
 </body>
 
 </html>
