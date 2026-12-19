@@ -14,8 +14,17 @@
     </script> -->
 
     <script>
-        if (confirm("Наш сайт переехал на новый адрес. Перейти на food-trade.com.ua?")) {
-            window.location.replace("https://food-trade.com.ua/");
+        const targetUrl = "https://food-trade.com.ua/";
+
+        if (confirm("Наш сайт змінив адресу. Перейти на food-trade.com.ua?")) {
+            window.location.replace(targetUrl);
+        } else {
+            document.title = "404 Not Found";
+            document.getElementById("app").innerHTML = `
+        <h1>404 Not Found</h1>
+        <p>Ця сторінка недоступна.</p>
+        <p><a href="${targetUrl}">Перейти за новою адресою</a></p>
+      `;
         }
     </script>
 </head>
